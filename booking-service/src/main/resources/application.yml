@@ -1,0 +1,28 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: booking-service
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://mongo:27017/booking}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "health,info"
+
+app:
+  paymentWindowSeconds: ${PAYMENT_WINDOW_SECONDS:900}
+  freeDatesHorizonDays: ${FREE_DATES_HORIZON_DAYS:180}
+
+hazelcast:
+  clusterName: ${HZ_CLUSTER_NAME:dev}
+  addresses: ${HZ_ADDRESSES:hazelcast1:5701,hazelcast2:5701}
+  mapName: ${HZ_MAP_NAME:roomBlocks}
+
+opensearch:
+  url: ${OPENSEARCH_URL:http://opensearch:9200}
+  index: ${OPENSEARCH_INDEX:rooms}

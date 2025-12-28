@@ -1,0 +1,28 @@
+{
+  "settings": {
+    "index": {
+      "number_of_shards": 1,
+      "number_of_replicas": 0
+    }
+  },
+  "mappings": {
+    "properties": {
+      "roomId": {
+        "type": "keyword"
+      },
+      "address": {
+        "type": "text"
+      },
+      "description": {
+        "type": "text"
+      },
+      "attrs": {
+        "type": "object",
+        "enabled": true
+      },
+      "freeDates": {
+        "type": "keyword"
+      }
+    }
+  }
+}
